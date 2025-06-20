@@ -4,7 +4,7 @@
 
 > **asCircular**\<`T`\>(`array`): `T`[]
 
-Defined in: [as-circular.ts:18](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/32414c44ad1f46d0b4251c19f86ce4e71f61be45/src/as-circular.ts#L18)
+Defined in: [as-circular.ts:18](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/2f2f46af9e32af1cf77646f7f746817bd30a2654/src/as-circular.ts#L18)
 
 Accepts an array and converts it into a circular array.
 
@@ -35,5 +35,5 @@ console.log(arr[3]); // prints 0
 console.log(arr[6]); // also prints 0
 console.log(arr[-1]); // prints 2
 console.log(arr[-4]); // also prints 2
-console.log(arr.at(-6)); // prints 0
+console.log(arr.at(-6)); // prints 0 fdsa
 ```
