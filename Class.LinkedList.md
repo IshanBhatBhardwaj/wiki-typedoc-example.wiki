@@ -1,26 +1,28 @@
-[😈API Reference](API%20Reference) / LinkedList
+[API Reference](API%20Reference) / LinkedList
 
 # Class: LinkedList\<T\>
 
-Defined in: [linked-list.ts:6](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/linked-list.ts#L6)
+Defined in: [linked-list.ts:6](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/linked-list.ts#L6)
 
 A doubly-linked list.
 
 ## Type Parameters
 
-• **T**
+### T
+
+`T`
 
 The type of data each node of the list will contain.
 
 ## Constructors
 
-### new LinkedList()
+### Constructor
 
-> **new LinkedList**\<`T`\>(): [`LinkedList`](Class.LinkedList)\<`T`\>
+> **new LinkedList**\<`T`\>(): `LinkedList`\<`T`\>
 
 #### Returns
 
-[`LinkedList`](Class.LinkedList)\<`T`\>
+`LinkedList`\<`T`\>
 
 ## Methods
 
@@ -28,7 +30,7 @@ The type of data each node of the list will contain.
 
 > **append**(`data`): `void`
 
-Defined in: [linked-list.ts:16](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/linked-list.ts#L16)
+Defined in: [linked-list.ts:16](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/linked-list.ts#L16)
 
 Appends data to the end of the list.
 
@@ -50,7 +52,7 @@ The data to be appended.
 
 > **prepend**(`data`): `void`
 
-Defined in: [linked-list.ts:35](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/linked-list.ts#L35)
+Defined in: [linked-list.ts:35](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/linked-list.ts#L35)
 
 Prepends data to the beginning of the list.
 
@@ -72,7 +74,7 @@ The data to be prepended.
 
 > **getFirst**(): `T`
 
-Defined in: [linked-list.ts:54](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/linked-list.ts#L54)
+Defined in: [linked-list.ts:54](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/linked-list.ts#L54)
 
 Retrieves the data held by the first node in the list.
 
@@ -88,7 +90,7 @@ Data of type `T`
 
 > **getLast**(): `T`
 
-Defined in: [linked-list.ts:67](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/linked-list.ts#L67)
+Defined in: [linked-list.ts:67](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/linked-list.ts#L67)
 
 Retrieves the data held by the last node in the list.
 
@@ -104,7 +106,7 @@ Data of type `T`
 
 > **removeFirst**(): `T`
 
-Defined in: [linked-list.ts:80](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/linked-list.ts#L80)
+Defined in: [linked-list.ts:80](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/linked-list.ts#L80)
 
 Removes the first node in the list and returns the data it held.
 
@@ -120,7 +122,7 @@ Data of type `T`
 
 > **removeLast**(): `T`
 
-Defined in: [linked-list.ts:103](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/linked-list.ts#L103)
+Defined in: [linked-list.ts:103](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/linked-list.ts#L103)
 
 Removes the last node in the list and returns the data it held.
 
@@ -136,7 +138,7 @@ Data of type `T`
 
 > **size**(): `number`
 
-Defined in: [linked-list.ts:126](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/linked-list.ts#L126)
+Defined in: [linked-list.ts:126](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/linked-list.ts#L126)
 
 Returns the number of items in the list.
 
@@ -152,7 +154,7 @@ The length of the list.
 
 > **isEmpty**(): `boolean`
 
-Defined in: [linked-list.ts:135](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/linked-list.ts#L135)
+Defined in: [linked-list.ts:135](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/linked-list.ts#L135)
 
 Returns true if the list contains no items.
 
@@ -166,10 +168,10 @@ A boolean value indicating whether or not the list is empty.
 
 ### \[iterator\]()
 
-> **\[iterator\]**(): `Generator`\<`T`, `void`\>
+> **\[iterator\]**(): `Generator`\<`T`, `void`, `unknown`\>
 
-Defined in: [linked-list.ts:139](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/linked-list.ts#L139)
+Defined in: [linked-list.ts:139](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/linked-list.ts#L139)
 
 #### Returns
 
-`Generator`\<`T`, `void`\>
+`Generator`\<`T`, `void`, `unknown`\>

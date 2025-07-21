@@ -1,16 +1,18 @@
-[😈API Reference](API%20Reference) / asCircular
+[API Reference](API%20Reference) / asCircular
 
 # Function: asCircular()
 
 > **asCircular**\<`T`\>(`array`): `T`[]
 
-Defined in: [as-circular.ts:18](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/fd429bb2a594a26f22d505935a7d2bf7b77402bc/src/as-circular.ts#L18)
+Defined in: [as-circular.ts:18](https://github.com/IshanBhatBhardwaj/wiki-typedoc-example/blob/5d6fd8b04257b57f2891a66d5ae805edb2cf30db/src/as-circular.ts#L18)
 
 Accepts an array and converts it into a circular array.
 
 ## Type Parameters
 
-• **T**
+### T
+
+`T`
 
 ## Parameters
 
